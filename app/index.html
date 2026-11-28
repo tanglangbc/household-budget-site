@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeBudget — A household budget that adds up</title>
+<meta name="description" content="HomeBudget: a free household budget planner with a 50/30/20 calculator, monthly planner, emergency-fund target, debt payoff comparison and savings goals. All math runs in your browser; nothing leaves your device.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">🏠 HomeBudget</a>
+  <nav class="mainnav" aria-label="Tools">
+    <a href="#/" data-nav="dashboard">Dashboard</a>
+    <a href="#/planner" data-nav="planner">Monthly planner</a>
+    <a href="#/split" data-nav="split">50/30/20</a>
+    <a href="#/emergency" data-nav="emergency">Emergency fund</a>
+    <a href="#/debt" data-nav="debt">Debt payoff</a>
+    <a href="#/goals" data-nav="goals">Savings goals</a>
+    <a href="#/guide" data-nav="guide">Guide</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>
+  <p>HomeBudget is a free budgeting tool. Figures shown are the <strong>example Rivera household</strong> unless you edit them — your edits stay in this browser only (localStorage) and are never sent anywhere.</p>
+  <p>Educational tool, not financial advice. Methods: 50/30/20 rule — Elizabeth Warren &amp; Amelia Warren Tyagi, <em>All Your Worth</em> (2005). Emergency-fund guidance: 3–6 months of essential expenses. <a href="#/guide">Sources &amp; method notes</a></p>
+</footer>
+</body>
+</html>
